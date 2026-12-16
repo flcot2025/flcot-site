@@ -2401,3 +2401,9 @@ pubnative.net, 1009429, RESELLER, d641df8625486a7b
 smaato.com, 1100054466, RESELLER, 07bcf65f187117b4
 global.e.mi.com, 441, RESELLER
 pubnative.net, 1018531, RESELLER, d641df8625486a7b
+
+# BIGO Ads - updated developer domain seller additions 2026-12-16
+bigo.sg, 6j3wdogesd, DIRECT
+genieesspv.jp, s39, RESELLER
+sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
